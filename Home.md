@@ -66,7 +66,7 @@ Diante dessas dificuldades, surgiu a necessidade de desenvolver um sistema que c
 * SpringDoc 
 * OpenAPI (Swagger)
 
-## Infra
+## Infra-estrutura
 
 * Docker
 * Docker Compose
