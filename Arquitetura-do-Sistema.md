@@ -12,7 +12,30 @@ O sistema foi desenvolvido utilizando o padrão arquitetural MVC (Model–View�
 
 A utilização do padrão MVC facilita a organização do código, melhora a manutenção do sistema e permite uma separação clara de responsabilidades dentro da aplicação.
 
-## Componentes do sistema
+
+## Ferramentas de desenvolvimento
+
+* Git
+* GitHub
+* Jira
+
+## CI/CD
+
+* GitHub Actions
+
+## Documentação
+
+* SpringDoc 
+* OpenAPI (Swagger)
+
+## Infra-estrutura
+
+* Docker
+* Docker Compose
+* Nginx
+
+
+## Utilização da Tecnologia
 
 ### Frontend
 
