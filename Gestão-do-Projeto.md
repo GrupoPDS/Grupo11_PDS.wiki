@@ -27,3 +27,15 @@ Cadastro de Acervo: Permite cadastrar, editar e excluir livros no sistema.
 Gestão de Usuários: Permite registrar usuários para que possam utilizar o sistema.
 
 Catálogo de Livros: Permite visualizar e buscar livros por título ou autor.
+
+## Sprint 3 — Funcionalidades do Sistema
+
+**A Sprint 3 foi focada na implementação das funcionalidades principais do sistema.**
+
+Gestão de Usuários: Implementação completa do gerenciamento de usuários e suas regras de negócio.
+
+Autenticação e Autorização: Criação do sistema de login e controle de acesso.
+
+Catálogo de Livros: Implementação da busca e visualização de livros no catálogo.
+
+Sistema de Empréstimos: Estrutura para registrar empréstimos de livros.
