@@ -8,6 +8,22 @@ O Sistema de Biblioteca é uma aplicação web desenvolvida com o objetivo de au
 
 O Sistema de Gerenciamento de Biblioteca foi desenvolvido com o objetivo de facilitar o controle do acervo e a gestão de empréstimos dentro de uma biblioteca. A aplicação permite centralizar informações importantes, melhorar a organização das atividades e oferecer uma interface simples para usuários e administradores.
 
+## Motivação
+
+Em muitas bibliotecas, principalmente em ambientes acadêmicos ou institucionais, o controle de livros e empréstimos ainda pode ser feito de forma manual ou através de sistemas pouco eficientes.
+
+Isso pode gerar problemas como:
+
+* dificuldade para localizar livros disponíveis
+
+* controle inadequado de empréstimos
+
+* atraso na devolução de livros
+
+* dificuldade para gerenciamento do acervo
+
+Diante dessas dificuldades, surgiu a necessidade de desenvolver um sistema que centralize essas informações e facilite a gestão da biblioteca.
+
 ## Funcionalidades:
 
 * Cadastro de Acervo
