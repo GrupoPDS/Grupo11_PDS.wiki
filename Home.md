@@ -59,6 +59,8 @@ mantendo registros atualizados sobre a gestão e reservas de livros.
 
 ## Projeto em funcionamento
 
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/7d4e42cf-9dd9-4433-9803-05326fdc18b3" />
+
 <img width="3780" height="1812" alt="image" src="https://github.com/user-attachments/assets/ef1cb3ec-5d5a-44aa-9b6e-b74cb4ef2a9c" />
 
 <img width="3819" height="1801" alt="image" src="https://github.com/user-attachments/assets/88dfd9a6-da88-4721-b034-3f27b5ea2f70" />
