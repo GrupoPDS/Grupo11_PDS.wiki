@@ -16,27 +16,27 @@ A utilização do padrão MVC facilita a organização do código, melhora a man
 
 ### Frontend
 
-Desenvolvido utilizando React + Vite
+* Desenvolvido utilizando React + Vite
 
-Responsável pela interface gráfica do sistema
+* Responsável pela interface gráfica do sistema
 
-Permite que usuários e bibliotecários interajam com as funcionalidades da aplicação
+* Permite que usuários e bibliotecários interajam com as funcionalidades da aplicação
 
 ### Backend
 
-Desenvolvido utilizando Spring Boot
+* Desenvolvido utilizando Spring Boot
 
-Responsável pelas regras de negócio do sistema
+* Responsável pelas regras de negócio do sistema
 
-Disponibiliza uma API REST para comunicação com o frontend
+* Disponibiliza uma API REST para comunicação com o frontend
 
 ### Infraestrutura
 
-Utilização de Docker para containerização dos serviços
+* Utilização de Docker para containerização dos serviços
 
-Docker Compose para orquestração da aplicação
+* Docker Compose para orquestração da aplicação
 
-GitHub Actions para automação de processos de integração contínua
+* GitHub Actions para automação de processos de integração contínua
 
 ### Fluxo de funcionamento
 
