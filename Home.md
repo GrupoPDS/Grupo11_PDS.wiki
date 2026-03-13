@@ -1,0 +1,58 @@
+# # Sistema de Biblioteca
+
+## ## Introdução
+
+O Sistema de Biblioteca é uma aplicação web desenvolvida com o objetivo de auxiliar na gestão e manutenção de bibliotecas, a plataforma permite que usuários se cadastrem e acompanhem suas reservas de livro. 
+
+## ## Objetivo final
+
+Sistema de biblioteca com funcionalidades voltadas para usuários e administradores,
+mantendo registros atualizados sobre a gestão e reservas de livros.
+
+## ## Funcionalidades:
+
+Cadastro de Acervo
+Gestão de Usuários
+Catálogo de Livros
+Realizar Empréstimo
+Controle de Devolução
+Reserva de Exemplares
+
+
+## ## Backend
+
+Java 17
+Spring Boot 3.2
+Maven
+
+## ## Frontend
+
+React
+TypeScript
+Vite
+TailwindCSS
+
+## ## Banco de Dados
+
+PostgreSQL 16
+
+## ## Ferramentas de desenvolvimento
+
+Git
+GitHub
+Jira Software> > 
+
+## ## CI/CD
+
+GitHub Actions
+
+## ## Documentação
+
+SpringDoc 
+OpenAPI (Swagger)
+
+## ## Infra
+
+Docker
+Docker Compose
+Nginx
