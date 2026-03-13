@@ -62,3 +62,5 @@ mantendo registros atualizados sobre a gestão e reservas de livros.
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/8f9f04f1-320b-4adb-a01e-39755773e898" />
 
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/bd6274c4-5912-4bd2-8ac4-0b63f7e34f1c" />
+
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/35e912c3-5874-4aa6-aee2-567a1f09da80" />
