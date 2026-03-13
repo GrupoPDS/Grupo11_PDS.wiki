@@ -11,48 +11,48 @@ mantendo registros atualizados sobre a gestão e reservas de livros.
 
 ## ## Funcionalidades:
 
-Cadastro de Acervo
-Gestão de Usuários
-Catálogo de Livros
-Realizar Empréstimo
-Controle de Devolução
-Reserva de Exemplares
+* Cadastro de Acervo
+* Gestão de Usuários
+* Catálogo de Livros
+* Realizar Empréstimo
+* Controle de Devolução
+* Reserva de Exemplares
 
 
 ## ## Backend
 
-Java 17
-Spring Boot 3.2
-Maven
+* Java 17
+* Spring Boot 3.2
+* Maven
 
 ## ## Frontend
 
-React
-TypeScript
-Vite
-TailwindCSS
+* React
+* TypeScript
+* Vite
+* TailwindCSS
 
 ## ## Banco de Dados
 
-PostgreSQL 16
+* PostgreSQL 16
 
 ## ## Ferramentas de desenvolvimento
 
-Git
-GitHub
-Jira Software> > 
+* Git
+* GitHub
+* Jira
 
 ## ## CI/CD
 
-GitHub Actions
+* GitHub Actions
 
 ## ## Documentação
 
-SpringDoc 
-OpenAPI (Swagger)
+* SpringDoc 
+* OpenAPI (Swagger)
 
 ## ## Infra
 
-Docker
-Docker Compose
-Nginx
+* Docker
+* Docker Compose
+* Nginx
