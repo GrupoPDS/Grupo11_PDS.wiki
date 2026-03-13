@@ -52,27 +52,6 @@ Diante dessas dificuldades, surgiu a necessidade de desenvolver um sistema que c
 
 * PostgreSQL 16
 
-## Ferramentas de desenvolvimento
-
-* Git
-* GitHub
-* Jira
-
-## CI/CD
-
-* GitHub Actions
-
-## Documentação
-
-* SpringDoc 
-* OpenAPI (Swagger)
-
-## Infra-estrutura
-
-* Docker
-* Docker Compose
-* Nginx
-
 ## Projeto em funcionamento
 
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/8f9f04f1-320b-4adb-a01e-39755773e898" />
