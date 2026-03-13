@@ -12,6 +12,25 @@ O sistema foi desenvolvido utilizando o padrão arquitetural MVC (Model–View�
 
 A utilização do padrão MVC facilita a organização do código, melhora a manutenção do sistema e permite uma separação clara de responsabilidades dentro da aplicação.
 
+## Tecnologias
+
+## Backend
+
+* Java 17
+* Spring Boot 3.2
+* Maven
+
+## Frontend
+
+* React
+* TypeScript
+* Vite
+* TailwindCSS
+
+## Banco de Dados
+
+* PostgreSQL 16
+
 
 ## Ferramentas de desenvolvimento
 
