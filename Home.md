@@ -33,21 +33,22 @@ Diante dessas dificuldades, surgiu a necessidade de desenvolver um sistema que c
 * Controle de Devolução
 * Reserva de Exemplares
 
+## Tecnologias
 
-## Backend
+### Backend
 
 * Java 17
 * Spring Boot 3.2
 * Maven
 
-## Frontend
+### Frontend
 
 * React
 * TypeScript
 * Vite
 * TailwindCSS
 
-## Banco de Dados
+### Banco de Dados
 
 * PostgreSQL 16
 
