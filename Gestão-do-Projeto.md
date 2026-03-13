@@ -10,7 +10,7 @@ Sprint 4 → finalização e melhorias
 
 ## Sprint 1 — Planejamento do Projeto
 
-A Sprint 1 foi dedicada à organização inicial do projeto e definição das bases para o desenvolvimento do sistema.
+**A Sprint 1 foi dedicada à organização inicial do projeto e definição das bases para o desenvolvimento do sistema.**
 
 Definição do tema: Foi definido que o sistema desenvolvido seria um gerenciador de biblioteca.
 
@@ -20,7 +20,7 @@ Estruturação do projeto: Foram criadas as primeiras histórias de usuário, or
 
 ## Sprint 2 — Estrutura Inicial do Sistema
 
-A Sprint 2 teve como objetivo implementar as funcionalidades básicas necessárias para o funcionamento inicial do sistema.
+**A Sprint 2 teve como objetivo implementar as funcionalidades básicas necessárias para o funcionamento inicial do sistema.**
 
 Cadastro de Acervo: Permite cadastrar, editar e excluir livros no sistema.
 
