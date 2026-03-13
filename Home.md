@@ -1,4 +1,4 @@
-# Sistema de Biblioteca
+# Sistema de Biblioteca (BiblioUFU)
 
 ## Introdução
 
@@ -56,3 +56,11 @@ mantendo registros atualizados sobre a gestão e reservas de livros.
 * Docker
 * Docker Compose
 * Nginx
+
+## Projeto em funcionamento
+
+<img width="3780" height="1812" alt="image" src="https://github.com/user-attachments/assets/ef1cb3ec-5d5a-44aa-9b6e-b74cb4ef2a9c" />
+
+<img width="3819" height="1801" alt="image" src="https://github.com/user-attachments/assets/88dfd9a6-da88-4721-b034-3f27b5ea2f70" />
+
+<img width="3817" height="1811" alt="image" src="https://github.com/user-attachments/assets/5f2bd108-a16d-4d66-af4f-ee9cbb345729" />
