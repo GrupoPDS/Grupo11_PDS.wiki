@@ -1,6 +1,16 @@
 # Arquitetura do Sistema
 
-O sistema foi desenvolvido utilizando uma arquitetura cliente-servidor, separando claramente a interface do usuário, as regras de negócio e a infraestrutura da aplicação.
+## Padrão Arquitetural
+
+O sistema foi desenvolvido utilizando o padrão arquitetural MVC (Model–View–Controller), que organiza a aplicação em três camadas principais, separando a lógica de negócio da interface do usuário.
+
+Model: Responsável pela representação dos dados e pelas regras de negócio da aplicação.
+
+View: Responsável pela interface com o usuário, desenvolvida no frontend utilizando React.
+
+Controller: Responsável por receber as requisições do sistema, processá-las e interagir com o Model. Essa camada foi implementada no backend utilizando Spring Boot.
+
+A utilização do padrão MVC facilita a organização do código, melhora a manutenção do sistema e permite uma separação clara de responsabilidades dentro da aplicação.
 
 ## Componentes do sistema
 
@@ -31,3 +41,4 @@ GitHub Actions para automação de processos de integração contínua
 ### Fluxo de funcionamento
 
 Usuário → Frontend (React) → API Backend (Spring Boot) → Banco de Dados
+
