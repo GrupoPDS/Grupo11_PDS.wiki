@@ -39,3 +39,13 @@ Autenticação e Autorização: Criação do sistema de login e controle de aces
 Catálogo de Livros: Implementação da busca e visualização de livros no catálogo.
 
 Sistema de Empréstimos: Estrutura para registrar empréstimos de livros.
+
+## Sprint 4 — Finalização do Sistema
+
+**A Sprint 4 foi dedicada à finalização das funcionalidades e melhorias do sistema.**
+
+Histórico de empréstimos: Permite que usuários visualizem seus empréstimos anteriores.
+
+Relatório de atrasos: Permite identificar livros com devolução em atraso.
+
+Ajustes e testes: Foram realizados ajustes, correções e testes gerais no sistema.
